@@ -1,0 +1,29 @@
+* Resumode do funcionamento do projeto(e como tentei aplicar):
+*      1- Chama o titulo Principal.java que inicia todo o sistema.
+*      2- Chama iniciarMenu.java onde recebe o menu Principal de escolhas para o usuario.             
+*         2a 1- adicionar moeda: chama o metodo 'adicionar()',
+                menu que escolhe o valor da moeda/nota e a quantidade.
+*               se passar, vai para metodo 'tipoMoeda()' para escolher para qual moeda vai ser convertido ou usar opção de voltar.                
+*               se passar, aplica o converter() que por sua vez chama os metodos na classe Real/Dolar/Euro,
+                para fazer as conversões e adicionar a lista chamando totalConvertido().            
+*               se passar, recebe validação para fazer nova operação ou voltar para menu Principal.
+                cada etapa tem uma validação de erro se caso digitar valores não válidos.
+*         2b 2- Listar Moedas: chama o metodo 'listagemMoedas', se tiver vazio retorna msg e se tiver moedas retorna um 'for' com os valores.
+                na listagem não aparece o 'id' que foic criado  remover(), pois a listagem é so com intuito visual de valores.
+*         2c 3- Calcular total em Reais: chama o metodo 'totalConvertido()',
+*               que pega todo valor adicionado ao ArrayList <Moeda> listamoedas e ja convertido em sua respectivas moedas esolhida e soma.
+*         2d 4- Remover Moeda: como foi solicitado para não ser igual a um saque de banco, fiz um 'for' para criar um tipo de 'id' para cada valor
+*               onde se caso remover, o usuário recebe a lista com o 'id' e remove da lista usando esse 'id'.
+*         2e 5- Sair: apenas finaliza o programa.
+*         2F 0- Resetar Cofrinho: criado para se caso pegar todas as moedas, ficar mais facil de resetar a lista.
+*               foi colocado uma validação de realmente pegar tudo no cofrinho, para caso aperte 0 sem querer.
+          2G    Caso digitar algum numero > 5 ou letras retorna uma msg de erro e retorna para o menu. 
+* 
+*      3- foram usados algumas maneiras para erros de validação, com intuido de mostrar soluções que aprendi.
+*          poderia também ter criado um único metodo para fazer essas soluções e economizar código para ficar mais limpo/menor.
+*          porem para mostrar o apreendizado fiz diferentes.
+*      4- O medodo adicionar() era um único metodo, achei melhor dividir pois estava muito grande, e ficando
+*          dificil de ler e compreeender. Então dividi eles em adicionar() e tipoMoeda(). 
+* 
+     
+    
